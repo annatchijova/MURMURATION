@@ -1,0 +1,7 @@
+Try a sparse flock with room to form long arcs:
+
+    murmuration --seed 17 --birds 14 --width 72 --height 24 --steps 240 --delay 0.06
+
+Try a crowded flock where separation dominates early motion:
+
+    murmuration --seed 31 --birds 80 --width 50 --height 18 --steps 180 --delay 0.05
